@@ -40,12 +40,10 @@
 
 Распространяется под лицензией [MIT](LICENSE).
 
-Discord-https://discord.gg/UwzT3SEtFR
-
 ---
 
 ### English
 
 KotLauncher is a launcher with a dark purple theme. Install mods directly from the launcher — no manual file copying needed. Download the latest release, pick your version, and play.
 
-Discord-https://discord.gg/UwzT3SEtFR
+
